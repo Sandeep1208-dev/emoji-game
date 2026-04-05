@@ -1,0 +1,18 @@
+.game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #9796f0, #fbc7d4);
+  font-family: 'Roboto', sans-serif;
+}
+
+.emoji-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  padding: 40px;
+  margin: 0;
+  max-width: 900px;
+}
